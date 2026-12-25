@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hey all, I'm Revvim414
 
-<!--
-**Revvim414/Revvim414** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ML engineer · native Turkish, learning Vietnamese
 
-Here are some ideas to get you started:
+I'm a ML engineer. Shipping things that work. Writing from Barcelona.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## A few things about me
+
+- 🗣️ Native Dutch, learning Portuguese
+- 🎯 Interested in side projects and clean code
+
+## Things I build with
+
+- `TypeScript & React`
+- `Elixir`
+- `Swift & iOS`
+- `Dart`
+- `Python & PyTorch`
+- `Python`
+- `C#`
+
+## Off-screen
+
+- Enjoys origami and kernel hacking
+- Always up for a good book recommendation
